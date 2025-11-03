@@ -1,3 +1,9 @@
+
+
+
+https://github.com/user-attachments/assets/0c2a18f6-f088-4429-abc0-0ef740fa1ecb
+
+
 # SiliconValleyJianYangClassificationMLapp
 
 A fun Core ML iOS app inspired by HBO’s Silicon Valley hotdog/not-hotdog demo. You take a photo or pick one from your library, and the app tells you if it’s a hotdog.
